@@ -4,7 +4,10 @@
   <p class="lead">為了讓結論可被檢驗、不流於「聽說」，本報告對每一個 PICO 子問題都跑了一條<strong>正式、可重現</strong>的系統性回顧流程。以下是每篇文獻必須通過的關卡。</p>
 
   <h3>檢索策略</h3>
-  <p>三大醫學資料庫並行檢索：<strong>Scopus（Elsevier）、PubMed（NCBI）、Embase</strong>。每個 PICO 以<strong>（介入詞）AND（結果詞）</strong>的布林結構查詢——介入詞為 semaglutide／tirzepatide／liraglutide／GLP-1 受體促效劑，結果詞依各子問題而定（減重、不良事件、生活型態、停藥復胖等）。日期下限設為 <strong>2016 年</strong>。</p>
+  <p>並行檢索 <strong>Scopus（Elsevier）</strong> 與 <strong>PubMed（NCBI）</strong>，其中 Scopus 跑兩道:一般檢索,以及加上醫學主題過濾（<code>subj=MEDI</code>）的一道。每個 PICO 以<strong>（介入詞）AND（結果詞）</strong>的布林結構查詢——介入詞為 semaglutide／tirzepatide／liraglutide／GLP-1 受體促效劑,結果詞依各子問題而定（減重、不良事件、生活型態、停藥復胖等）。日期下限設為 <strong>2016 年</strong>。</p>
+  <div class="callout co-warn">
+    <p><strong>關於資料庫的誠實說明:</strong>本流程原以「Embase」為名的那一道,實際上是<strong>透過 Scopus API 加醫學主題過濾</strong>的查詢,<strong>並非授權版 Embase 索引</strong>（因所用 Elsevier 金鑰僅有 Scopus 權限、無 Embase 訂閱)。因此實質來源為 <strong>Scopus（兩道）＋ PubMed</strong>,兩道 Scopus 內容高度重疊（去重時已移除重複)。Embase 獨有之內容(部分歐洲／藥學期刊、會議摘要)未涵蓋——這是本報告召回範圍的限制。</p>
+  </div>
   <div class="callout co-key">
     <p><strong>本次特別設定：不設每庫回傳上限。</strong>一般自動化檢索常默默截斷在每庫 100 筆、且以時間排序，導致漏掉指標型舊試驗。本報告<strong>移除此上限、全量抓取</strong>，因此光是「減重療效」一個子問題就命中近 8,000 篇，STEP 系列等關鍵 RCT 都被納入後再篩選。</p>
   </div>
