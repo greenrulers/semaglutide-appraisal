@@ -1,0 +1,41 @@
+<section class="chapter" id="ch1" data-title="方法與證據品質把關">
+  <h2 class="ch-title"><span class="ch-num">方法</span> 我們怎麼查、怎麼把關證據品質</h2>
+
+  <p class="lead">為了讓結論可被檢驗、不流於「聽說」，本報告對每一個 PICO 子問題都跑了一條<strong>正式、可重現</strong>的系統性回顧流程。以下是每篇文獻必須通過的關卡。</p>
+
+  <h3>檢索策略</h3>
+  <p>三大醫學資料庫並行檢索：<strong>Scopus（Elsevier）、PubMed（NCBI）、Embase</strong>。每個 PICO 以<strong>（介入詞）AND（結果詞）</strong>的布林結構查詢——介入詞為 semaglutide／tirzepatide／liraglutide／GLP-1 受體促效劑，結果詞依各子問題而定（減重、不良事件、生活型態、停藥復胖等）。日期下限設為 <strong>2016 年</strong>。</p>
+  <div class="callout co-key">
+    <p><strong>本次特別設定：不設每庫回傳上限。</strong>一般自動化檢索常默默截斷在每庫 100 筆、且以時間排序，導致漏掉指標型舊試驗。本報告<strong>移除此上限、全量抓取</strong>，因此光是「減重療效」一個子問題就命中近 8,000 篇，STEP 系列等關鍵 RCT 都被納入後再篩選。</p>
+  </div>
+
+  <h3>品質與真實性把關（每篇都要過）</h3>
+  <table class="data-table">
+    <thead><tr><th>關卡</th><th>規則</th><th>用意</th></tr></thead>
+    <tbody>
+      <tr><td>年份</td><td>僅收 <strong>2016 年（含）以後</strong></td><td>反映現代藥物與最新試驗</td></tr>
+      <tr><td>期刊品質</td><td><strong>僅收 Q1 期刊</strong>（SJR 第一四分位，strict）</td><td>排除低品質／掠奪性期刊</td></tr>
+      <tr><td>DOI 解析</td><td>每個 DOI 經 <strong>doi.org</strong> 實際解析</td><td>確認連結有效、文獻可取得</td></tr>
+      <tr><td>存在性驗證</td><td>每篇經 <strong>CrossRef 確認確有此文獻</strong></td><td>防止 AI 幻覺杜撰引用——本流程核心防線</td></tr>
+      <tr><td>關聯性篩選</td><td>數千篇池中依研究設計、指標試驗、引用數加權，挑最相關人體研究</td><td>從高召回收斂到可評析的核心證據</td></tr>
+    </tbody>
+  </table>
+
+  <h3>各子問題的檢索與納入數（PRISMA）</h3>
+  <table class="data-table">
+    <thead><tr><th>PICO</th><th>主題</th><th>檢索命中</th><th>Q1·≥2016</th><th>CrossRef 驗證</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>減重療效</td><td>7,875</td><td>2,990</td><td>2,985</td></tr>
+      <tr><td>2</td><td>速度／比較</td><td>9,121</td><td>2,916</td><td>2,908</td></tr>
+      <tr><td>3</td><td>安全性／副作用</td><td>9,317</td><td>3,095</td><td>3,084</td></tr>
+      <tr><td>4</td><td>飲食／運動</td><td>8,159</td><td>1,306</td><td>1,306</td></tr>
+      <tr><td>5</td><td>停藥反彈</td><td>6,760</td><td>1,285</td><td>1,285</td></tr>
+      <tr><td colspan="2"><strong>合計</strong></td><td><strong>41,232</strong></td><td><strong>11,592</strong></td><td><strong>11,568</strong></td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout co-warn">
+    <p><strong>獨立交叉查核（已完成）：</strong>五個子問題均經 <strong>OpenEvidence</strong>（以登入帳號的瀏覽器中繼查詢、CrossRef 驗證，2026-06）獨立查核，結論<strong>五項全部與本報告一致</strong>（見各章「OpenEvidence 獨立交叉查核」框）。</p>
+    <p><strong>本方法的限制：</strong>(1) 各子問題的證據池以關聯性<strong>啟發式</strong>篩選，非雙人獨立全文篩選；(2) GRADE 為 GRADE-style 套用，未經正式共識會議；(3) OpenEvidence 為方向一致性對照，非正式 kappa 信度；(4) 整體判定雖經邏輯一致性檢視，仍須<strong>領域醫師覆核</strong>。本報告為輔助性初評，非臨床指引。</p>
+  </div>
+</section>
